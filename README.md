@@ -1,13 +1,22 @@
 # UseAITools Studio (`useaitools.me`)
 
-Free client-side AI prompt optimizer, token cost calculators, 1,299+ tool reviews, and zero-telemetry browser utilities built on static Cloudflare Pages.
+Free client-side AI prompt optimizer, token cost calculators, 1,299+ tool reviews, EU/US regulatory compliance checkers, and zero-telemetry browser utilities hosted on Cloudflare Pages.
 
 - **Live Hub**: [https://useaitools.me/](https://useaitools.me/)
+- **All 22+ Client-Side Tools**: [https://useaitools.me/tools/](https://useaitools.me/tools/)
 - **AI Prompt Optimizer**: [https://useaitools.me/tools/ai-prompt-optimizer/](https://useaitools.me/tools/ai-prompt-optimizer/)
-- **All Browser Calculators**: [https://useaitools.me/tools/](https://useaitools.me/tools/)
+- **Submit Your AI Tool / Advertise**: [useaitools.me/submit/](https://useaitools.me/submit/) · [useaitools.me/advertise/](https://useaitools.me/advertise/)
 
-## Official Browser & Self-Publishing Utilities
+## Official Chrome Web Store Extensions & Creator Kits (Live)
 
-- **[PodProfit & Resize Guard](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe)** ([TryOnline Studio](https://tryouraitools.com/)) — Free local Etsy & print-on-demand net profit calculator, offline 300-DPI (`pHYs`) PNG resizer, and trademark risk scanner on the Chrome Web Store.
-- **[KDP Preflight & Bleed Fixer](https://kdp.useaitools.net/)** — Zero-upload browser tool to inspect & fix Amazon KDP paperback interior PDF bleed/gutter issues and calculate 300-DPI cover spine dimensions.
-- **[PromptPort](https://useaitools.me/promptport/)** — Export ChatGPT, Claude, Gemini, and DeepSeek threads cleanly to GitHub-Flavored Markdown, Obsidian YAML frontmatter, and print-ready PDFs.
+- **[#1 PodProfit & Resize Guard — Chrome Web Store](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe)** ([TryOnline](https://tryouraitools.com/)) — Free local Etsy & print-on-demand net profit calculator, offline 300-DPI (`pHYs`) PNG resizer, and trademark risk scanner.
+- **[#2 KDP Preflight & Bleed Auto-Fixer — Chrome Web Store](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd)** ([Web Studio](https://kdp.useaitools.net/)) — Zero-upload browser tool & Chrome extension to inspect and repair Amazon KDP interior PDF bleed/gutter issues + 300-DPI spine wrap (`$7.99/mo` or `$29` lifetime).
+- **Gumroad Digital Kits (`$9–$19` · [Full Showcase](https://tryouraitools.com/kit/))**: [Solo Founder Agent Ops Vault ($19)](https://9062378722276.gumroad.com/l/solo-founder-agent-ops-vault) · [Etsy + KDP Seller Launch Kit ($19)](https://9062378722276.gumroad.com/l/etsy-kdp-seller-launch-kit) · [Solo Founder Rules Pack ($9)](https://9062378722276.gumroad.com/l/solo-founder-rules-pack) · [Kids Habit & Coloring Vault ($9)](https://9062378722276.gumroad.com/l/kids-habit-coloring-vault)
+
+## Flagship Compliance & Publishing Checkers (`#18–#22`)
+
+- **#21 EU EAA WCAG 2.2 & 2027 US AI Chatbot Compliance Checker**: [useaitools.me/tools/eaa-wcag-accessibility-checker/](https://useaitools.me/tools/eaa-wcag-accessibility-checker/) ([B2B Audit & Patch Kits `$49/$199`](https://custom.useaitools.net/pricing/#b2b-compliance))
+- **#22 EU XRechnung 3.0 & EN 16931 XML Validator + Leitweg-ID Check**: [useaitools.me/tools/eu-xrechnung-einvoice-checker/](https://useaitools.me/tools/eu-xrechnung-einvoice-checker/)
+- **#18 EU GPSR Label Generator**: [useaitools.me/tools/eu-gpsr-label-generator/](https://useaitools.me/tools/eu-gpsr-label-generator/)
+- **#19 EU AI Act Article 50 Provenance Studio**: [useaiimage.com/article-50-ai-provenance/](https://useaiimage.com/article-50-ai-provenance/)
+- **PromptPort (AI Thread to Markdown/PDF)**: [useaitools.me/promptport/](https://useaitools.me/promptport/)
