@@ -13,10 +13,11 @@ Free client-side AI prompt optimizer, token cost calculators, 1,299+ tool review
 - **[#2 KDP Preflight & Bleed Auto-Fixer — Chrome Web Store](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd)** ([Web Studio](https://kdp.useaitools.net/)) — Zero-upload browser tool & Chrome extension to inspect and repair Amazon KDP interior PDF bleed/gutter issues + 300-DPI spine wrap (`$7.99/mo` or `$29` lifetime).
 - **Gumroad Digital Kits (`$9–$19` · [Full Showcase](https://tryouraitools.com/kit/))**: [Solo Founder Agent Ops Vault ($19)](https://9062378722276.gumroad.com/l/solo-founder-agent-ops-vault) · [Etsy + KDP Seller Launch Kit ($19)](https://9062378722276.gumroad.com/l/etsy-kdp-seller-launch-kit) · [Solo Founder Rules Pack ($9)](https://9062378722276.gumroad.com/l/solo-founder-rules-pack) · [Kids Habit & Coloring Vault ($9)](https://9062378722276.gumroad.com/l/kids-habit-coloring-vault)
 
-## Flagship Compliance & Publishing Checkers (`#18–#22`)
+## Flagship Compliance & Publishing Checkers (`#18–#23`)
 
-- **#21 EU EAA WCAG 2.2 & 2027 US AI Chatbot Compliance Checker**: [useaitools.me/tools/eaa-wcag-accessibility-checker/](https://useaitools.me/tools/eaa-wcag-accessibility-checker/) ([B2B Audit & Patch Kits `$49/$199`](https://custom.useaitools.net/pricing/#b2b-compliance))
-- **#22 EU XRechnung 3.0 & EN 16931 XML Validator + Leitweg-ID Check**: [useaitools.me/tools/eu-xrechnung-einvoice-checker/](https://useaitools.me/tools/eu-xrechnung-einvoice-checker/)
+- **#23 EU PPWR Packaging BOM & 27-Country EPR Calculator**: [useaitools.me/tools/eu-ppwr-packaging-epr-calculator/](https://useaitools.me/tools/eu-ppwr-packaging-epr-calculator/) ([Seller Pro `$19`](https://www.creem.io/product/prod_2LkSx9q8QS7YBafa070BkU) · [PPWR+GPSR Bundle `$29`](https://www.creem.io/product/prod_7ModrVD3w4lUBElNoH4JCk))
+- **#21 EU EAA WCAG 2.2 & 2027 US AI Chatbot Compliance Checker**: [useaitools.me/tools/eaa-wcag-accessibility-checker/](https://useaitools.me/tools/eaa-wcag-accessibility-checker/) ([Code Patch `$49`](https://www.creem.io/product/prod_5MGIC4tr37F8UicjaXZNRg) · [B2B Tiers](https://custom.useaitools.net/pricing/#b2b-compliance))
+- **#22 EU XRechnung 3.0 & EN 16931 XML Validator + Leitweg-ID Check**: [useaitools.me/tools/eu-xrechnung-einvoice-checker/](https://useaitools.me/tools/eu-xrechnung-einvoice-checker/) ([Batch Pro `$19`](https://www.creem.io/product/prod_2xOPgTvHQBB6O3Y2VA1qz))
 - **#18 EU GPSR Label Generator**: [useaitools.me/tools/eu-gpsr-label-generator/](https://useaitools.me/tools/eu-gpsr-label-generator/)
 - **#19 EU AI Act Article 50 Provenance Studio**: [useaiimage.com/article-50-ai-provenance/](https://useaiimage.com/article-50-ai-provenance/)
 - **PromptPort (AI Thread to Markdown/PDF)**: [useaitools.me/promptport/](https://useaitools.me/promptport/)
