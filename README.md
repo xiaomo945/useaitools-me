@@ -8,11 +8,12 @@ Free client-side AI prompt optimizer, token cost calculators, 1,299+ tool review
 - **AI Prompt Optimizer**: [https://useaitools.me/tools/ai-prompt-optimizer/](https://useaitools.me/tools/ai-prompt-optimizer/)
 - **Submit Your AI Tool / Advertise**: [useaitools.me/submit/](https://useaitools.me/submit/) · [useaitools.me/advertise/](https://useaitools.me/advertise/)
 
-## ⚡ Instant Solo-Founder & Seller Toolkits (`$9–$19` on Gumroad)
+## ⚡ Instant Solo-Founder & Seller Toolkits (`$6.99–$19` on Gumroad · `9/9` Published)
 
 - **[Solo Founder Rules Pack (`$9` Instant Download)](https://9062378722276.gumroad.com/l/solo-founder-rules-pack)** — Ready-to-drop `.cursorrules`, `CLAUDE.md` & Agent guardrails used to ship 40+ browser utilities and 9 web games without cloud bloat.
 - **[Etsy + KDP Seller Launch Kit (`$19` Instant Download)](https://9062378722276.gumroad.com/l/etsy-kdp-seller-launch-kit)** — Margin break-even calculators, KDP bleed/spine checklists & Etsy 13-tag SEO workflows.
-- **[Solo Founder Agent Ops Vault (`$19`)](https://9062378722276.gumroad.com/l/solo-founder-agent-ops-vault)** · **[Kids Habit & Coloring Vault (`$9`)](https://9062378722276.gumroad.com/l/kids-habit-coloring-vault)** ([Full Showcase](https://tryouraitools.com/kit/))
+- **[EU GPSR & PPWR Compliance Pack (`$19`)](https://9062378722276.gumroad.com/l/eu-gpsr-ppwr-compliance-pack)** · **[Freelance EAA WCAG Audit Pack (`$12`)](https://9062378722276.gumroad.com/l/freelance-eaa-audit-pack)** · **[KDP & Etsy POD Calculator Kit (`$19`)](https://9062378722276.gumroad.com/l/kdp-etsy-pod-calculator-kit)** · **[AI Printables Starter Vault (`$9`)](https://9062378722276.gumroad.com/l/ai-printables-starter-vault)**
+- **[Solo Founder Agent Ops Vault (`$19`)](https://9062378722276.gumroad.com/l/solo-founder-agent-ops-vault)** · **[Kids Habit & Coloring Vault (`$9`)](https://9062378722276.gumroad.com/l/kids-habit-coloring-vault)** · **[Claude Anti-Ban ZH Self-Serve Pack (`$6.99`)](https://9062378722276.gumroad.com/l/claude-zh-stable-setup-guide)** ([All Kits](https://tryouraitools.com/kit/))
 - **[#1 PodProfit & Resize Guard — Chrome Web Store](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe)** ([TryOnline](https://tryouraitools.com/)) — Free local Etsy & POD profit calculator, 300-DPI (`pHYs`) PNG resizer, and trademark risk scanner.
 - **[#2 KDP Preflight & Bleed Auto-Fixer — Chrome Web Store](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd)** ([Web Studio](https://kdp.useaitools.net/)) — Zero-upload browser tool & extension to fix Amazon KDP interior PDF bleed/gutter issues (`$7.99/mo` or `$29` lifetime).
 
