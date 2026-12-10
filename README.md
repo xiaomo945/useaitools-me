@@ -3,7 +3,8 @@
 Free client-side AI prompt optimizer, token cost calculators, 1,299+ tool reviews, EU/US regulatory compliance checkers, and zero-telemetry browser utilities hosted on Cloudflare Pages.
 
 - **Live Hub**: [https://useaitools.me/](https://useaitools.me/)
-- **All 40+ Client-Side Studios (`#1–#39` Live `200`)**: [https://useaitools.me/tools/](https://useaitools.me/tools/)
+- **All 41+ Client-Side Studios (`#1–#41` Live `200`)**: [https://useaitools.me/tools/](https://useaitools.me/tools/)
+- **AI Search Directory (`llms.txt`)**: [https://useaitools.me/llms.txt](https://useaitools.me/llms.txt)
 - **AI Prompt Optimizer**: [https://useaitools.me/tools/ai-prompt-optimizer/](https://useaitools.me/tools/ai-prompt-optimizer/)
 - **Submit Your AI Tool / Advertise**: [useaitools.me/submit/](https://useaitools.me/submit/) · [useaitools.me/advertise/](https://useaitools.me/advertise/)
 
@@ -15,7 +16,10 @@ Free client-side AI prompt optimizer, token cost calculators, 1,299+ tool review
 - **[#1 PodProfit & Resize Guard — Chrome Web Store](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe)** ([TryOnline](https://tryouraitools.com/)) — Free local Etsy & POD profit calculator, 300-DPI (`pHYs`) PNG resizer, and trademark risk scanner.
 - **[#2 KDP Preflight & Bleed Auto-Fixer — Chrome Web Store](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd)** ([Web Studio](https://kdp.useaitools.net/)) — Zero-upload browser tool & extension to fix Amazon KDP interior PDF bleed/gutter issues (`$7.99/mo` or `$29` lifetime).
 
-## Flagship Compliance, Creator & Indie Studios (`#18–#39`, 100% Client-Side)
+## Flagship Compliance, Creator & Indie Studios (`#18–#41`, 100% Client-Side)
+
+- **#40 Printable Monthly Calendar & Habit Grid PDF Maker**: [useaitools.me/tools/printable-monthly-habit-calendar-maker/](https://useaitools.me/tools/printable-monthly-habit-calendar-maker/) ([US Letter Print Workflow](https://useaitools.me/guides/printable-habit-calendar-pdf-workflow-guide/))
+- **#41 Zero-Login Freelance Invoice & PAID Receipt Maker (PDF)**: [useaitools.me/tools/freelance-invoice-receipt-pdf-maker/](https://useaitools.me/tools/freelance-invoice-receipt-pdf-maker/) ([Net 7/15/30 Billing Guide](https://useaitools.me/guides/freelance-invoice-net-terms-client-billing-guide/))
 
 - **#33 Steam & itch.io Indie Game Pricing & Wishlist Revenue Estimator**: [useaitools.me/tools/steam-indie-game-pricing-wishlist-calculator/](https://useaitools.me/tools/steam-indie-game-pricing-wishlist-calculator/) ([Playbook](https://useaitools.me/guides/steam-indie-game-wishlist-revenue-pricing-guide/))
 - **#34 AI Character Card & Study Buddy Prompt Builder**: [useaitools.me/tools/ai-character-roleplay-prompt-card-maker/](https://useaitools.me/tools/ai-character-roleplay-prompt-card-maker/) ([Guide](https://useaitools.me/guides/ai-character-card-custom-instructions-guide/))
@@ -40,3 +44,12 @@ Free client-side AI prompt optimizer, token cost calculators, 1,299+ tool review
 - **#19 EU AI Act Article 50 Provenance Studio**: [useaiimage.com/article-50-ai-provenance/](https://useaiimage.com/article-50-ai-provenance/)
 - **PromptPort (AI Thread to Markdown/PDF)**: [useaitools.me/promptport/](https://useaitools.me/promptport/)
 - **Free Web H5 Mini-Games (`9` Live · [Hippo Arcade](https://hippo-arcade-en.pages.dev/))**: **[#9 Cozy Relic Dig](https://hippo-arcade-en.pages.dev/cozy-relic-dig/)** ([Portal](https://tryouraitools.com/arcade/cozy-relic-dig/)) · **[#8 Aqua Scrap Bastion (Free Act 1 Demo)](https://xiaomo945.itch.io/aqua-scrap-bastion)** ([Play Portal](https://tryouraitools.com/arcade/aqua-scrap-bastion/)) · [Pack Defense](https://xiaomo945.itch.io/pack-defense) · [Dice Gambit](https://xiaomo945.itch.io/dice-gambit) · [Block Crown](https://xiaomo945.itch.io/block-crown) · [Neon Screw Master](https://xiaomo945.itch.io/neon-screw-master) · [Hippo Drink Sort](https://xiaomo945.itch.io/hippo-drink-sort) · [Pinball Evolution](https://xiaomo945.itch.io/pinball-evolution) · [Shard Breaker](https://xiaomo945.itch.io/shard-breaker)
+
+## 2026 Engineering, SaaS & Seller Comparison Playbooks
+
+- **[Zero-Fee Shopify Product Customizer Apps vs. Monthly Plans (2026)](https://useaitools.me/guides/best-zero-fee-shopify-product-customizer-apps-2026/)**
+- **[Amazon KDP Spine Width & 0.125" Bleed Reference Chart (6x9, 8.5x11)](https://useaitools.me/guides/amazon-kdp-spine-width-bleed-reference-chart-2026/)**
+- **[Etsy Fees & 15% Offsite Ads Net Margin Tiers ($5 to $100 Orders)](https://useaitools.me/guides/etsy-fees-offsite-ads-net-margin-tiers-2026/)**
+- **[Cursor vs. Windsurf vs. Claude Code Token Cost Breakdown (2026)](https://useaitools.me/guides/cursor-vs-windsurf-vs-claude-code-token-cost-2026/)**
+- **[Reverse ETL & Customer Data Activation Tools Comparison (2026)](https://useaitools.me/guides/best-reverse-etl-customer-data-activation-tools-2026/)**
+- **[AI Video Ad Generators for TikTok & Pinterest ROAS (2026)](https://useaitools.me/guides/best-ai-video-ad-generators-tiktok-pinterest-roas-2026/)**
