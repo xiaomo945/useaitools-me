@@ -1,28 +1,28 @@
 # UseAITools Studio (`useaitools.me`)
 
-Free client-side AI prompt optimizer, token cost calculators, 1,299+ tool reviews, EU/US regulatory compliance checkers, and zero-telemetry browser utilities hosted on Cloudflare Pages.
+72 free client-side B2B AI calculators, 1,377+ curated B2B SaaS/AI tool reviews, EU/US regulatory compliance checkers, and zero-telemetry `/llms.txt` directory utilities hosted on Cloudflare Pages.
 
-- **Live Hub**: [https://useaitools.me/](https://useaitools.me/)
-- **All 42+ Client-Side Studios (`#1–#42` Live `200`)**: [https://useaitools.me/tools/](https://useaitools.me/tools/)
+- **Live Hub (`72 Free B2B Calculators`)**: [https://useaitools.me/](https://useaitools.me/)
+- **All Studios & Tool Index (`1,377+ Tools`)**: [https://useaitools.me/tools/](https://useaitools.me/tools/)
 - **AI Search Directory (`llms.txt`)**: [https://useaitools.me/llms.txt](https://useaitools.me/llms.txt)
 - **AI Prompt Optimizer**: [https://useaitools.me/tools/ai-prompt-optimizer/](https://useaitools.me/tools/ai-prompt-optimizer/)
-- **Submit Your AI Tool / Advertise**: [useaitools.me/submit/](https://useaitools.me/submit/) · [useaitools.me/advertise/](https://useaitools.me/advertise/)
+- **PromptPort (AI Thread to Markdown/PDF)**: [https://useaitools.me/promptport/](https://useaitools.me/promptport/)
 
-## ⚡ Instant Solo-Founder & Seller Toolkits (`$9–$19.90` on Gumroad · `9/9` Published)
+## Directory Submissions & Monthly B2B Sponsorships
 
-- **[Solo Founder Rules Pack (`$9` Instant Download)](https://9062378722276.gumroad.com/l/solo-founder-rules-pack)** — Ready-to-drop `.cursorrules`, `CLAUDE.md` & Agent guardrails used to ship 40+ browser utilities and 9 web games without cloud bloat.
-- **[Etsy + KDP Seller Launch Kit (`$19` Instant Download)](https://9062378722276.gumroad.com/l/etsy-kdp-seller-launch-kit)** — Margin break-even calculators, KDP bleed/spine checklists & Etsy 13-tag SEO workflows.
-- **[EU GPSR & PPWR Compliance Pack (`$19`)](https://9062378722276.gumroad.com/l/eu-gpsr-ppwr-compliance-pack)** · **[Freelance EAA WCAG Audit Pack (`$12`)](https://9062378722276.gumroad.com/l/freelance-eaa-audit-pack)** · **[KDP & Etsy POD Calculator Kit (`$19`)](https://9062378722276.gumroad.com/l/kdp-etsy-pod-calculator-kit)** · **[AI Printables Starter Vault (`$9`)](https://9062378722276.gumroad.com/l/ai-printables-starter-vault)**
-- **[Solo Founder Agent Ops Vault (`$19`)](https://9062378722276.gumroad.com/l/solo-founder-agent-ops-vault)** · **[Kids Habit & Coloring Vault (`$9`)](https://9062378722276.gumroad.com/l/kids-habit-coloring-vault)** · **[Claude Anti-Ban ZH Self-Serve Pack (`$19.90`)](https://9062378722276.gumroad.com/l/claude-zh-stable-setup-guide)** ([All Kits](https://tryouraitools.com/kit/))
-- **[#1 PodProfit & Resize Guard — Chrome Web Store](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe)** ([TryOnline](https://tryouraitools.com/)) — Free local Etsy & POD profit calculator, 300-DPI (`pHYs`) PNG resizer, and trademark risk scanner.
-- **[#2 KDP Preflight & Bleed Auto-Fixer — Chrome Web Store](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd)** ([Web Studio](https://kdp.useaitools.net/)) — Zero-upload browser tool & extension to fix Amazon KDP interior PDF bleed/gutter issues (`$7.99/mo` or `$29` lifetime).
+- **Submit Your SaaS or AI Tool**: [`useaitools.me/submit/`](https://useaitools.me/submit/) — Free editorial queue or **`$79` 48-hour Editorial Fast-Track Review** (`/tool/<slug>/` + Schema + IndexNow).
+- **Sponsor & Media Kit (`DR 22`)**: [`useaitools.me/advertise/`](https://useaitools.me/advertise/) — Transparent **`$49–$399/mo`** monthly or **`$499–$3,990/yr`** annual placements (Brand Mention `$49/mo`, Featured Article `$99/mo`, Growth Pack `$199/mo`, Exclusive Category Banner `$399/mo`; strictly monthly/annual).
+- **Custom B2B Compliance Implementation**: [`custom.useaitools.net/pricing/#b2b-compliance`](https://custom.useaitools.net/pricing/#b2b-compliance)
 
-## Flagship Compliance, Creator & Indie Studios (`#18–#42`, 100% Client-Side)
+## Standalone Track A Developer & Author Tools
+
+- **KDP Preflight & Bleed Auto-Fixer**: [Chrome Web Store](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd) · [Web Studio (`kdp.useaitools.net`)](https://kdp.useaitools.net/) — Zero-upload browser PDF preflight & gutter auto-fixer (free audit; Pro subscriptions from `$7.99/mo`).
+
+## Flagship Compliance, SaaS & Creator Studios (`useaitools.me`)
 
 - **#40 Printable Monthly Calendar & Habit Grid PDF Maker**: [useaitools.me/tools/printable-monthly-habit-calendar-maker/](https://useaitools.me/tools/printable-monthly-habit-calendar-maker/) ([US Letter Print Workflow](https://useaitools.me/guides/printable-habit-calendar-pdf-workflow-guide/))
 - **#41 Zero-Login Freelance Invoice & PAID Receipt Maker (PDF)**: [useaitools.me/tools/freelance-invoice-receipt-pdf-maker/](https://useaitools.me/tools/freelance-invoice-receipt-pdf-maker/) ([Net 7/15/30 Billing Guide](https://useaitools.me/guides/freelance-invoice-net-terms-client-billing-guide/))
 - **#42 Proxy Bandwidth & Static ISP Cost Calculator**: [useaitools.me/tools/proxy-bandwidth-cost-calculator/](https://useaitools.me/tools/proxy-bandwidth-cost-calculator/) ([2026 Static ISP & Residential Proxy Guide](https://useaitools.me/guides/best-static-isp-residential-proxies-ai-scraping-tiktok-shop-2026/))
-
 - **#33 Steam & itch.io Indie Game Pricing & Wishlist Revenue Estimator**: [useaitools.me/tools/steam-indie-game-pricing-wishlist-calculator/](https://useaitools.me/tools/steam-indie-game-pricing-wishlist-calculator/) ([Playbook](https://useaitools.me/guides/steam-indie-game-wishlist-revenue-pricing-guide/))
 - **#34 AI Character Card & Study Buddy Prompt Builder**: [useaitools.me/tools/ai-character-roleplay-prompt-card-maker/](https://useaitools.me/tools/ai-character-roleplay-prompt-card-maker/) ([Guide](https://useaitools.me/guides/ai-character-card-custom-instructions-guide/))
 - **#35 Etsy, Canva & POD Aesthetic Color Palette & Contrast Studio**: [useaitools.me/tools/pod-color-palette-hex-generator/](https://useaitools.me/tools/pod-color-palette-hex-generator/) ([Contrast Guide](https://useaitools.me/guides/pod-color-palette-shirt-contrast-guide/))
@@ -44,8 +44,6 @@ Free client-side AI prompt optimizer, token cost calculators, 1,299+ tool review
 - **#22 EU XRechnung 3.0 & EN 16931 XML Validator + Leitweg-ID Check**: [useaitools.me/tools/eu-xrechnung-einvoice-checker/](https://useaitools.me/tools/eu-xrechnung-einvoice-checker/) ([Batch Pro `$19`](https://www.creem.io/product/prod_2xOPgTvHQBB6O3Y2VA1qz))
 - **#18 EU GPSR Label Generator**: [useaitools.me/tools/eu-gpsr-label-generator/](https://useaitools.me/tools/eu-gpsr-label-generator/)
 - **#19 EU AI Act Article 50 Provenance Studio**: [useaiimage.com/article-50-ai-provenance/](https://useaiimage.com/article-50-ai-provenance/)
-- **PromptPort (AI Thread to Markdown/PDF)**: [useaitools.me/promptport/](https://useaitools.me/promptport/)
-- **Free Web H5 Mini-Games (`10` Live · `9/9` on itch.io · [Hippo Arcade](https://hippo-arcade-en.pages.dev/))**: **[#10 Rift Kiting Master](https://xiaomo945.itch.io/rift-kiting-master)** ([Play Portal](https://tryouraitools.com/arcade/rift-kiting-master/)) · **[#9 Cozy Relic Dig](https://hippo-arcade-en.pages.dev/cozy-relic-dig/)** ([Portal](https://tryouraitools.com/arcade/cozy-relic-dig/)) · **[#8 Aqua Scrap Bastion (Free Act 1 Demo)](https://xiaomo945.itch.io/aqua-scrap-bastion)** ([Play Portal](https://tryouraitools.com/arcade/aqua-scrap-bastion/)) · [Pack Defense](https://xiaomo945.itch.io/pack-defense) · [Dice Gambit](https://xiaomo945.itch.io/dice-gambit) · [Block Crown](https://xiaomo945.itch.io/block-crown) · [Neon Screw Master](https://xiaomo945.itch.io/neon-screw-master) · [Hippo Drink Sort](https://xiaomo945.itch.io/hippo-drink-sort) · [Pinball Evolution](https://xiaomo945.itch.io/pinball-evolution) · [Shard Breaker](https://xiaomo945.itch.io/shard-breaker)
 
 ## 2026 Engineering, SaaS & Seller Comparison Playbooks
 
