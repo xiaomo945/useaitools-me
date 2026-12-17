@@ -2,6 +2,11 @@
 
 72 free client-side B2B AI calculators, 1,377+ curated B2B SaaS/AI tool reviews, EU/US regulatory compliance checkers, and zero-telemetry `/llms.txt` directory utilities hosted on Cloudflare Pages.
 
+> **3-Second Quickstart (Free Tools -> AI-GEO Audit -> Submit/Sponsor):**
+> - ⚡ **CLI / AI-Search Check**: `curl -fsS https://useaitools.me/llms.txt | head -n 20`
+> - 🌐 **Free 60s Browser Calculators**: [AI Agent Token Burn](https://useaitools.me/tools/ai-agent-token-burn-calculator/) · [`/llms.txt` Generator](https://useaitools.me/tools/llms-txt-generator/) · [KDP Spine & Bleed](https://useaitools.me/tools/kdp-spine-bleed-calculator/)
+> - 💼 **Directory Submit & B2B Sponsorships**: [Submit SaaS (`$79` 48h Review)](https://useaitools.me/submit/) · [Sponsor Rate Card (`$49–$399/mo`, `$499–$3,990/yr`)](https://useaitools.me/advertise/)
+
 - **Live Hub (`72 Free B2B Calculators`)**: [https://useaitools.me/](https://useaitools.me/)
 - **All Studios & Tool Index (`1,377+ Tools`)**: [https://useaitools.me/tools/](https://useaitools.me/tools/)
 - **AI Search Directory (`llms.txt`)**: [https://useaitools.me/llms.txt](https://useaitools.me/llms.txt)
