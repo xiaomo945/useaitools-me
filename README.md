@@ -1,6 +1,6 @@
 # UseAITools Studio (`useaitools.me`)
 
-72 free client-side B2B AI calculators, 1,377+ curated B2B SaaS/AI tool reviews, EU/US regulatory compliance checkers, and zero-telemetry `/llms.txt` directory utilities hosted on Cloudflare Pages.
+72 free client-side B2B AI calculators, 1,378+ curated B2B SaaS/AI tool reviews (1,483 indexed pages), EU/US regulatory compliance checkers, and zero-telemetry `/llms.txt` directory utilities hosted on Cloudflare Pages.
 
 > **3-Second Quickstart (Free Tools -> AI-GEO Audit -> Submit/Sponsor):**
 > - ⚡ **CLI / AI-Search Check**: `curl -fsS https://useaitools.me/llms.txt | head -n 20`
@@ -8,16 +8,17 @@
 > - 💼 **Directory Submit & B2B Sponsorships**: [Submit SaaS (`$79` 48h Review)](https://useaitools.me/submit/) · [Sponsor Rate Card (`$49–$399/mo`, `$499–$3,990/yr`)](https://useaitools.me/advertise/)
 
 - **Live Hub (`72 Free B2B Calculators`)**: [https://useaitools.me/](https://useaitools.me/)
-- **All Studios & Tool Index (`1,377+ Tools`)**: [https://useaitools.me/tools/](https://useaitools.me/tools/)
+- **All Studios & Tool Index (`1,378+ Tools` · `1,483 Pages`)**: [https://useaitools.me/tools/](https://useaitools.me/tools/)
 - **AI Search Directory (`llms.txt`)**: [https://useaitools.me/llms.txt](https://useaitools.me/llms.txt)
 - **AI Prompt Optimizer**: [https://useaitools.me/tools/ai-prompt-optimizer/](https://useaitools.me/tools/ai-prompt-optimizer/)
 - **PromptPort (AI Thread to Markdown/PDF)**: [https://useaitools.me/promptport/](https://useaitools.me/promptport/)
 
-## B2B Dev, AI Infra & Proxy Directory (`/tool/*` · Batch 32 Live)
+## B2B Dev, AI Infra, FinOps & Cloud Directory (`/tool/*` · Batch 32–33 Live)
 
-- **LLM Gateways, Serving & Knowledge Workflows**: [OpenRouter](https://useaitools.me/tool/openrouter/) · [LiteLLM](https://useaitools.me/tool/litellm/) · [vLLM](https://useaitools.me/tool/vllm/) · [Janas](https://useaitools.me/tool/janas/) · [RemNote Flashcard Workflow Guide](https://useaitools.me/blog/remnote-review-notes-that-become-flashcards/)
+- **LLM Gateways, Coding, Serving & Knowledge Workflows**: [Claude Code](https://useaitools.me/tool/claude-code/) · [ChatGPT](https://useaitools.me/tool/chatgpt/) · [Tabnine](https://useaitools.me/tool/tabnine/) · [Harvey](https://useaitools.me/tool/harvey/) · [OpenRouter](https://useaitools.me/tool/openrouter/) · [LiteLLM](https://useaitools.me/tool/litellm/) · [vLLM](https://useaitools.me/tool/vllm/) · [Janas](https://useaitools.me/tool/janas/) · [RemNote Flashcard Workflow Guide](https://useaitools.me/blog/remnote-review-notes-that-become-flashcards/)
 - **Proxies, Browser Automation & QA**: [Bright Data](https://useaitools.me/tool/bright-data/) · [Oxylabs](https://useaitools.me/tool/oxylabs/) · [Playwright](https://useaitools.me/tool/playwright/) · [BrowserStack](https://useaitools.me/tool/browserstack/) · [Checkly](https://useaitools.me/tool/checkly/)
-- **Backend, Cloud, Observability & GTM**: [Supabase](https://useaitools.me/tool/supabase/) · [Cloudflare](https://useaitools.me/tool/cloudflare/) · [Coolify](https://useaitools.me/tool/coolify/) · [Hetzner](https://useaitools.me/tool/hetzner/) · [Datadog](https://useaitools.me/tool/datadog/) · [Sentry](https://useaitools.me/tool/sentry/) · [PostHog](https://useaitools.me/tool/posthog/) · [Apollo](https://useaitools.me/tool/apollo/) · [ZoomInfo](https://useaitools.me/tool/zoominfo/) · [DocuSign](https://useaitools.me/tool/docusign/) · [PandaDoc](https://useaitools.me/tool/pandadoc/) · [WeatherDeck](https://useaitools.me/tool/weatherdeck/)
+- **Cloud, FinOps, IaC & Observability**: [Finout](https://useaitools.me/tool/finout/) · [Kubecost](https://useaitools.me/tool/kubecost/) · [Arize](https://useaitools.me/tool/arize/) · [Grafana](https://useaitools.me/tool/grafana/) · [Terraform](https://useaitools.me/tool/terraform/) · [Neon](https://useaitools.me/tool/neon/) · [Render](https://useaitools.me/tool/render/) · [Railway](https://useaitools.me/tool/railway/) · [Clerk](https://useaitools.me/tool/clerk/) · [Resend](https://useaitools.me/tool/resend/) · [PagerDuty](https://useaitools.me/tool/pagerduty/) · [Supabase](https://useaitools.me/tool/supabase/) · [Cloudflare](https://useaitools.me/tool/cloudflare/) · [Coolify](https://useaitools.me/tool/coolify/) · [Hetzner](https://useaitools.me/tool/hetzner/) · [Datadog](https://useaitools.me/tool/datadog/) · [Sentry](https://useaitools.me/tool/sentry/) · [PostHog](https://useaitools.me/tool/posthog/)
+- **GTM, Comms, Payments & Ops**: [Linear](https://useaitools.me/tool/linear/) · [Airtable](https://useaitools.me/tool/airtable/) · [Twilio](https://useaitools.me/tool/twilio/) · [OpenPhone](https://useaitools.me/tool/openphone/) · [Stripe](https://useaitools.me/tool/stripe/) · [Klaviyo](https://useaitools.me/tool/klaviyo/) · [ActiveCampaign](https://useaitools.me/tool/activecampaign/) · [Wistia](https://useaitools.me/tool/wistia/) · [ServiceTitan](https://useaitools.me/tool/servicetitan/) · [Apollo](https://useaitools.me/tool/apollo/) · [ZoomInfo](https://useaitools.me/tool/zoominfo/) · [DocuSign](https://useaitools.me/tool/docusign/) · [PandaDoc](https://useaitools.me/tool/pandadoc/) · [WeatherDeck](https://useaitools.me/tool/weatherdeck/)
 
 ## Directory Submissions & Monthly B2B Sponsorships
 
