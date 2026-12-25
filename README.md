@@ -76,3 +76,14 @@
 - **[AI Tools for Newsletter Writing & Subscriber Growth (2026)](https://useaitools.me/blog/ai-tools-newsletter-writing-subscriber-growth-2026/)**
 - **[Best AI Writing Tools for Email Newsletters (2026)](https://useaitools.me/blog/best-ai-writing-tools-email-newsletters-2026/)**
 - **[beehiiv vs. Kit vs. Systeme.io: B2B Newsletter Monetization (2026)](https://useaitools.me/blog/beehiiv-vs-kit-vs-systeme-io-b2b-newsletter-monetization-2026/)**
+
+## 2027 Open First-Party B2B AI Benchmarks (UseAITools.me)
+- **Study #12 (100 AI & Dev API Docs Benchmark)**: 96% expose `/llms.txt`, 66% support `Accept: text/markdown`, saving 94.7% vs raw HTML median 81,366 tokens -> [Full Report on UseAITools.me](https://useaitools.me/blog/ai-agent-docs-llms-txt-markdown-benchmark-2027/) | [Open CSV & SVG Gist](https://gist.github.com/xiaomo945/f52cbdda2ef6d51c80fb58f07faef6b1)
+- **Study #11 (40 B2B AI/SaaS Pricing & Credit Traps Audit)**: 75% gate via AI credits, 60% hide per-credit unit rates, 90% gate enterprise tiers -> [Full Report on UseAITools.me](https://useaitools.me/blog/ai-saas-pricing-transparency-credit-traps-2027/) | [Open CSV & SVG Gist](https://gist.github.com/xiaomo945/600ac7973b9c182a376c95c5bc74aaca)
+- **Study #08 (100 B2B SaaS & DevTools MCP Server Security Audit)**: 54% expose `mcp.<domain>` yet 72% lack `/.well-known/mcp.json` and 89% lack RFC 9728 OAuth metadata -> [Full Report on UseAITools.me](https://useaitools.me/blog/mcp-server-discovery-oauth-security-audit-2027/) | [Open CSV & SVG Gist](https://gist.github.com/xiaomo945/08291327d6a7202fb6b9ce801681563f)
+- **UseAITools.me Free AI Search & GEO Audit Hub**: [Audit Portal](https://useaitools.me/audit/) | [Public Changelog](https://useaitools.me/changelog/)
+
+## Featured B2B Tool Reviews & Workflows (UseAITools.me)
+- [OpenChart Review on UseAITools.me](https://useaitools.me/tool/openchart/)
+- [Cutmark Review on UseAITools.me](https://useaitools.me/tool/cutmark/)
+- [AI Newsletter Writing Workflow Guide on UseAITools.me](https://useaitools.me/blog/ai-newsletter-writing-workflow-convert-subscribers-clients-2026/)
