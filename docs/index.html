@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jan 2027 AI API Cost &amp; GPT-4o / Gemini 3.8 Flash Migration Calculator (UseAITools.me)</title>
+<meta name="description" content="Interactive local B2B AI API FinOps calculator for the Jan 1 Gemini 3.8 Flash 2x hike, Jan 6 tts-1 shutdown, and Jan 14 GPT-4o/4.1 cutoff.">
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:2rem auto;padding:0 1.25rem;line-height:1.65;color:#111}input{padding:.45rem;width:110px;border:1px solid #ccc;border-radius:6px}button{background:#0b57d0;color:#fff;border:0;padding:.55rem 1rem;border-radius:6px;cursor:pointer}.box{background:#f5f7fb;padding:1rem;border-radius:8px;margin:1rem 0}a{color:#0b57d0}</style>
+</head>
+<body>
+<h1>Jan 2027 AI API Cost &amp; Model Cutoff Migration Calculator</h1>
+<p>Interactive FinOps documentation companion for <code>xiaomo945/useaitools-me</code>. Estimate monthly token spend before and after the Jan 1-14, 2027 API price changes and deprecations locally in your browser.</p>
+<div class="box">
+  <label>Monthly Input (M tokens): <input id="mi" type="number" value="500"></label>
+  <label>Monthly Output (M tokens): <input id="mo" type="number" value="100"></label>
+  <button id="fbtn">Calculate Monthly Spend</button>
+  <pre id="fout">Click to compare Gemini 3.8 Flash 2x hike, Batch API (50% off), GPT-4o legacy, and gpt-6-luna...</pre>
+</div>
+<h2>Jan 1-14, 2027 Migration Playbooks &amp; B2B FinOps Tools (UseAITools.me)</h2>
+<ul>
+  <li><a href="https://useaitools.me/blog/gemini-3-8-flash-jan-1-2027-price-doubling-finops-math/">Jan 1, 2027 Gemini 3.8 Flash 2x Price Doubling FinOps Math &amp; Batch API Fix</a></li>
+  <li><a href="https://useaitools.me/blog/openai-tts-1-shutdown-jan-6-2027-migration/">Jan 6, 2027 OpenAI tts-1 / tts-1-hd / 4o-mini-tts Shutdown Migration Guide</a></li>
+  <li><a href="https://useaitools.me/blog/openai-gpt-4o-gpt-4-1-jan-14-2027-model-not-found-migration/">Jan 14, 2027 OpenAI GPT-4o &amp; GPT-4.1 Cutoff Migration Checklist</a></li>
+  <li><a href="https://useaitools.me/tools/ai-token-api-cost-calculator/">UseAITools.me Full AI Token &amp; API Cost Calculator</a> | <a href="https://useaitools.me/tools/b2b-geo-ai-search-roi-calculator/">B2B GEO &amp; AI Search ROI Calculator</a></li>
+  <li><a href="https://useaitools.me/blog/ai-saas-pricing-transparency-credit-traps-2027/">2027 B2B AI SaaS Pricing Transparency &amp; Credit Traps Audit (n=40)</a> | <a href="https://useaitools.me/audit/">Free Live GEO Grader</a></li>
+</ul>
+<script>
+document.getElementById('fbtn').onclick=function(){
+  var i=Number(document.getElementById('mi').value)||0;
+  var o=Number(document.getElementById('mo').value)||0;
+  var gemOld=i*0.75+o*3.75;
+  var gemNew=i*1.50+o*7.50;
+  var gpt4o=i*2.50+o*10.00;
+  var luna=i*0.10+o*0.50;
+  document.getElementById('fout').textContent=
+    'Gemini 3.8 Flash (Pre-Jan 1 / Batch API 50% off): $'+gemOld.toFixed(2)+'/mo\n'+
+    'Gemini 3.8 Flash (Post-Jan 1 Real-Time 2x Hike):  $'+gemNew.toFixed(2)+'/mo (+$'+((gemNew-gemOld).toFixed(2))+')\n'+
+    'Legacy GPT-4o (Retiring Jan 14):                  $'+gpt4o.toFixed(2)+'/mo\n'+
+    'Next-Gen Low-Cost Tier (gpt-6-luna $0.10/$0.50):  $'+luna.toFixed(2)+'/mo (Save '+(((gpt4o-luna)/Math.max(1,gpt4o)*100).toFixed(1))+'%)';
+};
+</script>
+</body>
+</html>
