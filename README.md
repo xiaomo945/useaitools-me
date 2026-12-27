@@ -1,11 +1,11 @@
 # UseAITools Studio (`useaitools.me`)
 
-72 free client-side B2B AI calculators, 818 `/tool/*` deep reviews (`1,398+` directory tools · `1,563` indexed pages), EU/US regulatory compliance checkers, and zero-telemetry `/llms.txt` directory utilities hosted on Cloudflare Pages.
+Use browser-based calculators to estimate AI costs, compare tools and plan integrations. Browse the [AI tool directory](https://useaitools.me/) or open the [machine-readable site guide](https://useaitools.me/llms.txt).
 
 > **3-Second Quickstart (Free Tools -> AI-GEO Audit -> Submit/Sponsor):**
 > - ⚡ **CLI / AI-Search Check**: `curl -fsS https://useaitools.me/llms.txt | head -n 20`
 > - 🌐 **Free 60s Browser Calculators**: [AI Agent Token Burn](https://useaitools.me/tools/ai-agent-token-burn-calculator/) · [`/llms.txt` Generator](https://useaitools.me/tools/llms-txt-generator/) · [KDP Spine & Bleed](https://useaitools.me/tools/kdp-spine-bleed-calculator/)
-> - 💼 **Directory Submit & B2B Sponsorships**: [Submit SaaS (`$79` 48h Review)](https://useaitools.me/submit/) · [Sponsor Rate Card (`$49–$399/mo`, `$499–$3,990/yr`)](https://useaitools.me/advertise/)
+> - **For tool makers**: [Submit a product for review](https://useaitools.me/submit/) · [Compare sponsorship formats and prices](https://useaitools.me/advertise/)
 
 - **Live Hub (`72 Free B2B Calculators`)**: [https://useaitools.me/](https://useaitools.me/)
 - **All Studios & Tool Index (`1,398+ Tools` · `1,563 Pages`)**: [https://useaitools.me/tools/](https://useaitools.me/tools/)
@@ -27,10 +27,10 @@
 - **AI Agents, Coding Guardrails, Device & Local Rust Inference (Batch 36)**: [Capslk Agent](https://useaitools.me/tool/capslk-agent/) · [ConferenceFindr](https://useaitools.me/tool/conferencefindr/) · [DevOpsPilot AI](https://useaitools.me/tool/devopspilot-ai/) · [Ego Lite](https://useaitools.me/tool/ego-lite/) · [Feyn](https://useaitools.me/tool/feyn/) · [Hapsland](https://useaitools.me/tool/hapsland/) · [iPhone Use](https://useaitools.me/tool/iphone-use/) · [Luke](https://useaitools.me/tool/luke/) · [MLX Direct Decider](https://useaitools.me/tool/mlx-direct-decider/) · [Moching](https://useaitools.me/tool/moching/) · [Nobodywho](https://useaitools.me/tool/nobodywho/) · [Nyrion](https://useaitools.me/tool/nyrion/) · [OpenLume](https://useaitools.me/tool/openlume/) · [rStation](https://useaitools.me/tool/rstation/) · [Senseplane](https://useaitools.me/tool/senseplane/)
 - **Video UGC Ads, WebMCP Design, Voice & Research Agents (Batch 36)**: [AgentSocialX](https://useaitools.me/tool/agentsocialx/) · [AIVideosUGC](https://useaitools.me/tool/aivideosugc/) · [RxFilm Studio](https://useaitools.me/tool/rxfilm-studio/) · [Saanora](https://useaitools.me/tool/saanora/) · [UI Design Editor](https://useaitools.me/tool/ui-design-editor/) · [VoxScribe](https://useaitools.me/tool/voxscribe/)
 
-## Directory Submissions & Monthly B2B Sponsorships
+## Directory Submissions & B2B Sponsorships
 
-- **Submit Your SaaS or AI Tool**: [`useaitools.me/submit/`](https://useaitools.me/submit/) — Free editorial queue or **`$79` 48-hour Editorial Fast-Track Review** (`/tool/<slug>/` + Schema + IndexNow).
-- **Sponsor & Media Kit (`DR 22`)**: [`useaitools.me/advertise/`](https://useaitools.me/advertise/) — Transparent **`$49–$399/mo`** monthly or **`$499–$3,990/yr`** annual placements (Brand Mention `$49/mo`, Featured Article `$99/mo`, Growth Pack `$199/mo`, Exclusive Category Banner `$399/mo`; instant category slot check & IndexNow receipt; strictly monthly/annual).
+- **Submit a SaaS product or AI tool**: Choose the free editorial queue or a paid priority review on the [submission page](https://useaitools.me/submit/). Check the current fee and review window before paying.
+- **Sponsor a placement**: See the [current media kit](https://useaitools.me/advertise/) for formats, fees and placement periods. Include your product URL, target audience and preferred dates when asking about availability.
 - **Custom B2B Compliance Implementation**: [`custom.useaitools.net/pricing/#b2b-compliance`](https://custom.useaitools.net/pricing/#b2b-compliance)
 
 ## Standalone Track A Developer & Author Tools
