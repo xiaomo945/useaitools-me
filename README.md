@@ -118,3 +118,6 @@
 ### Empirical Research: 2027 B2B AI SaaS Developer Docs Platform, OpenAPI & llms.txt Audit (#35)
 - **Full Empirical Report**: [2027 B2B AI SaaS Dev Docs Platform, OpenAPI & llms.txt Audit](https://useaitools.me/blog/b2b-ai-saas-dev-docs-platform-openapi-llms-audit-2027/) (Mintlify leads at 47 domains vs Docusaurus/Fumadocs/Starlight/ReadMe/Fern/GitBook combined at 27; `docs.*/llms.txt` adoption reaches 72.8% vs 17.5% for public OpenAPI specs)
 - **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/71932da136d9b39e2a19b0b2db9b9549)
+
+### Empirical Research: 2027 B2B AI SaaS ATS Stack Audit: Ashby vs Greenhouse vs Lever (#37)
+- **Full Empirical Report**: [2027 B2B AI SaaS ATS Adoption Audit (Ashby vs Greenhouse vs Lever)](https://useaitools.me/blog/b2b-ai-saas-ats-ashby-greenhouse-lever-audit-2027/) (Ashby leads B2B AI hiring infrastructure at 57 companies / 54.3% share vs Greenhouse 31 and Lever 7)
