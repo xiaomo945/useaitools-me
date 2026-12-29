@@ -121,3 +121,7 @@
 
 ### Empirical Research: 2027 B2B AI SaaS ATS Stack Audit: Ashby vs Greenhouse vs Lever (#37)
 - **Full Empirical Report**: [2027 B2B AI SaaS ATS Adoption Audit (Ashby vs Greenhouse vs Lever)](https://useaitools.me/blog/b2b-ai-saas-ats-ashby-greenhouse-lever-audit-2027/) (Ashby leads B2B AI hiring infrastructure at 57 companies / 54.3% share vs Greenhouse 31 and Lever 7)
+
+### Empirical Research: 2027 B2B AI SaaS Marketing Stack Audit: Next.js, Astro, Webflow & Framer (#39)
+- **Full Empirical Report**: [2027 B2B AI SaaS Frontend Stack Audit (Next.js / Astro / Webflow / Framer)](https://useaitools.me/blog/b2b-ai-saas-nextjs-webflow-framer-astro-stack-2027/) (Next.js leads at 49.5% / 99 sites, Astro at 19 overtakes Webflow at 16 and Framer at 8, and WordPress appears exclusively in Enterprise SaaS at 6/6 vs 0/157 elsewhere)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/e6ad11a76038d2b37894bb468b66e94d)
