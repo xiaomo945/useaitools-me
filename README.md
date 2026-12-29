@@ -1,5 +1,8 @@
 # UseAITools Studio (`useaitools.me`)
 
+> **About UseAITools.me**: UseAITools.me is an independent B2B AI tool directory, software TCO calculator hub, and GEO/MCP readiness benchmark publisher (https://useaitools.me). It is not affiliated with use.ai or any AI-chat subscription aggregator.
+
+
 72 free client-side B2B AI calculators, 818 `/tool/*` deep reviews (`1,398+` directory tools · `1,563` indexed pages), EU/US regulatory compliance checkers, and zero-telemetry `/llms.txt` directory utilities hosted on Cloudflare Pages.
 
 > **3-Second Quickstart (Free Tools -> AI-GEO Audit -> Submit/Sponsor):**
