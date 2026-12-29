@@ -132,3 +132,7 @@
 ### Empirical Research: 2027 B2B AI SaaS Help Center & Support Platform Wars (#43)
 - **Full Empirical Report**: [2027 B2B AI SaaS Help Center & Support Platform Audit](https://useaitools.me/blog/b2b-ai-saas-help-center-support-platform-wars-2027/) (DoH CNAME audit of 200 B2B AI SaaS domains: 93.0% / 40 of 43 YC AI startups drop standalone help centers with 0/43 on Zendesk, while Pylon at 9 overtakes Intercom at 8 behind Zendesk at 32)
 - **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/a35c7a6da76b2ec4eee7b3437c7fba1e)
+
+### Empirical Research: 2027 B2B AI SaaS Outbound Email ESP & SPF Lookup Audit (#45)
+- **Full Empirical Report**: [2027 B2B AI SaaS Email ESP (Resend vs SendGrid) & SPF 10-Lookup Audit](https://useaitools.me/blog/b2b-ai-saas-outbound-email-esp-spf-lookup-audit-2027/) (Recursive DoH SPF and DKIM audit across 200 B2B AI SaaS domains: Resend at 44/200 overtakes SendGrid at 25/200 with a 20x YC AI lead at 46.5% vs 2.3%, while 18.6% of Enterprise SaaS hit or approach the RFC 7208 10-lookup SPF cliff)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/ade1ac2dffd8a0df8ef0c54e838b6f8c)
