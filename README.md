@@ -128,3 +128,7 @@
 
 ### Empirical Research: 2027 B2B AI SaaS Status Page & Incident Platform Wars (#41)
 - **Full Empirical Report**: [2027 B2B AI SaaS Status Page & Incident Platform Audit](https://useaitools.me/blog/b2b-ai-saas-status-page-incident-platform-wars-2027/) (Atlassian Statuspage leads at 51 domains vs incident.io at 33 and Better Stack at 10, while 81.4% of YC AI startups lack a public `status.*` endpoint)
+
+### Empirical Research: 2027 B2B AI SaaS Help Center & Support Platform Wars (#43)
+- **Full Empirical Report**: [2027 B2B AI SaaS Help Center & Support Platform Audit](https://useaitools.me/blog/b2b-ai-saas-help-center-support-platform-wars-2027/) (DoH CNAME audit of 200 B2B AI SaaS domains: 93.0% / 40 of 43 YC AI startups drop standalone help centers with 0/43 on Zendesk, while Pylon at 9 overtakes Intercom at 8 behind Zendesk at 32)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/a35c7a6da76b2ec4eee7b3437c7fba1e)
