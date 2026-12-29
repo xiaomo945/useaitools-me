@@ -125,3 +125,6 @@
 ### Empirical Research: 2027 B2B AI SaaS Marketing Stack Audit: Next.js, Astro, Webflow & Framer (#39)
 - **Full Empirical Report**: [2027 B2B AI SaaS Frontend Stack Audit (Next.js / Astro / Webflow / Framer)](https://useaitools.me/blog/b2b-ai-saas-nextjs-webflow-framer-astro-stack-2027/) (Next.js leads at 49.5% / 99 sites, Astro at 19 overtakes Webflow at 16 and Framer at 8, and WordPress appears exclusively in Enterprise SaaS at 6/6 vs 0/157 elsewhere)
 - **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/e6ad11a76038d2b37894bb468b66e94d)
+
+### Empirical Research: 2027 B2B AI SaaS Status Page & Incident Platform Wars (#41)
+- **Full Empirical Report**: [2027 B2B AI SaaS Status Page & Incident Platform Audit](https://useaitools.me/blog/b2b-ai-saas-status-page-incident-platform-wars-2027/) (Atlassian Statuspage leads at 51 domains vs incident.io at 33 and Better Stack at 10, while 81.4% of YC AI startups lack a public `status.*` endpoint)
