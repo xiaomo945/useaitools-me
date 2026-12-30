@@ -136,3 +136,8 @@
 ### Empirical Research: 2027 B2B AI SaaS Outbound Email ESP & SPF Lookup Audit (#45)
 - **Full Empirical Report**: [2027 B2B AI SaaS Email ESP (Resend vs SendGrid) & SPF 10-Lookup Audit](https://useaitools.me/blog/b2b-ai-saas-outbound-email-esp-spf-lookup-audit-2027/) (Recursive DoH SPF and DKIM audit across 200 B2B AI SaaS domains: Resend at 44/200 overtakes SendGrid at 25/200 with a 20x YC AI lead at 46.5% vs 2.3%, while 18.6% of Enterprise SaaS hit or approach the RFC 7208 10-lookup SPF cliff)
 - **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/ade1ac2dffd8a0df8ef0c54e838b6f8c)
+
+### Developer Onboarding & B2B Sponsorships (UseAITools.me)
+- **Developer Portal (Google One-Click Login)**: Sign in directly at [useaitools.me/developers/](https://useaitools.me/developers/) or submit a B2B AI tool at [useaitools.me/submit/](https://useaitools.me/submit/)
+- **Monthly & Annual B2B Category Sponsorships**: View live placement specifications and transparent monthly/annual rates at [useaitools.me/advertise/](https://useaitools.me/advertise/)
+- **Voluntary Live GEO Score Badges**: Check your live score and optional embed snippet at [useaitools.me/badges/](https://useaitools.me/badges/)
