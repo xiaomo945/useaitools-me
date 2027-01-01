@@ -32,13 +32,13 @@
 
 ## Directory Submissions & Monthly B2B Sponsorships
 
-- **Submit Your SaaS or AI Tool**: [`useaitools.me/submit/`](https://useaitools.me/submit/) — Free editorial queue or **`$79` 48-hour Editorial Fast-Track Review** (`/tool/<slug>/` + Schema + IndexNow).
-- **Sponsor & Media Kit (`DR 22`)**: [`useaitools.me/advertise/`](https://useaitools.me/advertise/) — Transparent **`$49–$399/mo`** monthly or **`$499–$3,990/yr`** annual placements (Brand Mention `$49/mo`, Featured Article `$99/mo`, Growth Pack `$199/mo`, Exclusive Category Banner `$399/mo`; instant category slot check & IndexNow receipt; strictly monthly/annual).
+- **Submit Your SaaS or AI Tool**: [`useaitools.me/submit/`](https://useaitools.me/submit/): Free editorial queue or **`$79` 48-hour Editorial Fast-Track Review** (`/tool/<slug>/` + Schema + IndexNow).
+- **Sponsor & Media Kit (`DR 22`)**: [`useaitools.me/advertise/`](https://useaitools.me/advertise/): Transparent **`$49–$399/mo`** monthly or **`$499–$3,990/yr`** annual placements (Brand Mention `$49/mo`, Featured Article `$99/mo`, Growth Pack `$199/mo`, Exclusive Category Banner `$399/mo`; instant category slot check & IndexNow receipt; strictly monthly/annual).
 - **Custom B2B Compliance Implementation**: [`custom.useaitools.net/pricing/#b2b-compliance`](https://custom.useaitools.net/pricing/#b2b-compliance)
 
 ## Standalone Track A Developer & Author Tools
 
-- **KDP Preflight & Bleed Auto-Fixer**: [Chrome Web Store](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd) · [Web Studio (`kdp.useaitools.net`)](https://kdp.useaitools.net/) — Zero-upload browser PDF preflight & gutter auto-fixer (free audit; Pro subscriptions from `$7.99/mo`).
+- **KDP Preflight & Bleed Auto-Fixer**: [Chrome Web Store](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd) · [Web Studio (`kdp.useaitools.net`)](https://kdp.useaitools.net/): Zero-upload browser PDF preflight & gutter auto-fixer (free audit; Pro subscriptions from `$7.99/mo`).
 
 ## Flagship Compliance, SaaS & Creator Studios (`useaitools.me`)
 
